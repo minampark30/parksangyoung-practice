@@ -1,0 +1,14 @@
+# 업무 따라가기 
+Git Hub 접속 
+-> 레파지토리
+-> Code 복사
+-> 탐색기로 이동
+-> 탐색기에서 자신의 git 열기
+-> 탐색기 터미널 열기
+-> 탐색기에 git clone + 복사붙이기
+-> VS Code로 이동
+-> 맨 위 왼쪽 File 열기
+-> Add Code to workspace 클릭하고 박스 안의 Yes 클릭
+-> 탐색기로 이동
+-> Add
+-> Do you~ Yes 클릭
