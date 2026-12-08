@@ -1,0 +1,64 @@
+if score >= 90:
+    print("A")
+elif score >= 80:
+    print("B")
+elif score >= 70:
+    print("C")
+else:
+    print("F")
+
+나이 = 25
+회원 = True
+
+if 나이 >= 19 and 회원:
+    print("입장 가능")
+
+else:
+    print("입장 불가")
+
+이름 = "홍길동"
+태어난 해 = 2000
+나이 = 2026 - 태어난 해
+print(f"{이름}님의 나이는 {나이}세입니다.")
+
+숫자 = 7
+if 숫자 % 2 == 0:
+    print("짝수")
+else:
+    print("홀수")
+
+if 온도 >= 30:
+    print("덥다")
+elif 온도 <= 10:
+    print("춥다")
+else:
+    print("적당하다")
+
+년도 = 2026
+if (년도 % 4 == 0 and 년도 % 100 != 0) or (년도 % 400 == 0):
+    print(f"{년도}년은 윤년입니다.")
+
+(f:Formula{name:'계지탕'})-[r:TREATS]->(s:Symptom{name:'발열'})
+
+숫자 = 7
+if 숫자 % 2 == 0:
+    print("짝수")
+else: 
+    print("홀수")
+
+
+for i in range(5):
+    print(i)
+
+for i in range(1, 6):
+    print(i)
+
+합계 = 0
+for i in range(1, 101)
+    합계 = 합계 + i
+print(f"1부터 100까지의 합계는 {합계}입니다.")
+
+count = 1
+while count <= 3
+    print(f{count}번째 반복)
+    count += 1
