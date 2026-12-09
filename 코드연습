@@ -62,3 +62,8 @@ count = 1
 while count <= 3
     print(f{count}번째 반복)
     count += 1
+
+(a:Formula {name:'향귤탕'})
+
+Match (a:Formula)
+Where a.name IN['향귤탕', '계지탕']
